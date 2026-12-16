@@ -5,7 +5,7 @@ Mechanism: instead of a generic "Day of X, celebrate by Y", the line
 honours a tiny thing that always loses — the final ice cube, usually
 dumped in the sink. The pun name ("Last-Cube Standing") is memorable,
 and the ritual only makes sense for that cube: rescue it, crown it on
-a spoon throne, and watch its "tiny sunset" melt. Warm, visual, and
+a spoon, and watch its tiny sunset as it melts. Warm, visual, and
 doable today with any glass of ice water.
 """
 
@@ -13,7 +13,7 @@ import os
 
 ENTRY = (
     "Last-Cube Standing Day: rescue the final ice cube from the sink, "
-    "crown it on a spoon throne, and watch its tiny sunset melt."
+    "crown it on a spoon, and watch its tiny sunset as it melts."
 )
 
 
